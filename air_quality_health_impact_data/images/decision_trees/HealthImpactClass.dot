@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="HealthImpactScore <= 80.007\ngini = 0.3\nsamples = 4358\nvalue = [3615, 427, 203, 73, 40]\nclass = 0.0", fillcolor="#ea995e"] ;
+1 [label="HealthImpactScore <= 60.12\ngini = 0.504\nsamples = 604\nvalue = [7, 391, 163, 40, 3]\nclass = 1.0", fillcolor="#bbf299"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="HealthImpactScore <= 40.352\ngini = 0.32\nsamples = 197\nvalue = [2, 1, 159, 33, 2]\nclass = 3.0", fillcolor="#67ebd2"] ;
+1 -> 2 ;
+3 [label="gini = 0.0\nsamples = 32\nvalue = [0, 0, 0, 32, 0]\nclass = 2.0", fillcolor="#3c39e5"] ;
+2 -> 3 ;
+4 [label="gini = 0.071\nsamples = 165\nvalue = [2, 1, 159, 1, 2]\nclass = 3.0", fillcolor="#40e6c7"] ;
+2 -> 4 ;
+5 [label="RespiratoryCases <= 2.5\ngini = 0.081\nsamples = 407\nvalue = [5, 390, 4, 7, 1]\nclass = 1.0", fillcolor="#81e641"] ;
+1 -> 5 ;
+6 [label="gini = 0.0\nsamples = 1\nvalue = [1, 0, 0, 0, 0]\nclass = 0.0", fillcolor="#e58139"] ;
+5 -> 6 ;
+7 [label="gini = 0.077\nsamples = 406\nvalue = [4, 390, 4, 7, 1]\nclass = 1.0", fillcolor="#80e641"] ;
+5 -> 7 ;
+8 [label="HealthImpactScore <= 80.257\ngini = 0.076\nsamples = 3754\nvalue = [3608, 36, 40, 33, 37]\nclass = 0.0", fillcolor="#e68641"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+9 [label="WindSpeed <= 11.018\ngini = 0.625\nsamples = 4\nvalue = [2, 1, 0, 0, 1]\nclass = 0.0", fillcolor="#f6d5bd"] ;
+8 -> 9 ;
+10 [label="gini = 0.5\nsamples = 2\nvalue = [0, 1, 0, 0, 1]\nclass = 1.0", fillcolor="#ffffff"] ;
+9 -> 10 ;
+11 [label="gini = 0.0\nsamples = 2\nvalue = [2, 0, 0, 0, 0]\nclass = 0.0", fillcolor="#e58139"] ;
+9 -> 11 ;
+12 [label="RespiratoryCases <= 21.5\ngini = 0.075\nsamples = 3750\nvalue = [3606, 35, 40, 33, 36]\nclass = 0.0", fillcolor="#e68641"] ;
+8 -> 12 ;
+13 [label="gini = 0.074\nsamples = 3748\nvalue = [3605, 34, 40, 33, 36]\nclass = 0.0", fillcolor="#e68641"] ;
+12 -> 13 ;
+14 [label="gini = 0.5\nsamples = 2\nvalue = [1, 1, 0, 0, 0]\nclass = 0.0", fillcolor="#ffffff"] ;
+12 -> 14 ;
+}
